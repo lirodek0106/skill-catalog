@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="현재 사용할 수 있는 Codex 스킬과 복사 가능한 질문 예시를 한곳에서 찾아보세요." />
     <meta name="theme-color" content="#18211b" />
-    <title>My Skill Index — 복사해서 바로 쓰는 스킬 카탈로그</title>
+    <title>내 스킬 사전 — 복사해서 바로 쓰는 질문 모음</title>
     <style>
       :root {
         --ink: #18211b;
@@ -225,6 +225,8 @@
         min-width: 0;
         border: 2px solid var(--line);
         background: var(--white);
+        border-radius: 16px;
+        overflow: hidden;
         box-shadow: 4px 4px 0 rgba(24, 33, 27, .95);
         transition: transform .16s ease, box-shadow .16s ease;
       }
@@ -267,6 +269,7 @@
         font-size: .82rem;
         line-height: 1.5;
         overflow-wrap: anywhere;
+        border-radius: 10px;
       }
 
       .copy-button {
@@ -330,14 +333,43 @@
       }
 
       @media (max-width: 620px) {
-        .shell { width: min(100% - 22px, 1180px); }
-        .topbar { align-items: flex-start; }
-        .status { max-width: 145px; text-align: right; }
-        .hero { padding: 54px 0 38px; gap: 28px; }
-        h1 { font-size: clamp(3.4rem, 17vw, 5.1rem); }
+        body { background-size: auto, 24px 24px, 24px 24px, auto; }
+        .shell { width: min(100% - 24px, 1180px); }
+        .topbar { align-items: center; padding: 14px 0; }
+        .brand { gap: 8px; font-size: .92rem; }
+        .brand-mark { width: 30px; height: 30px; box-shadow: 2px 2px 0 var(--ink); }
+        .status { max-width: 118px; text-align: right; font-size: .74rem; }
+        .hero { padding: 32px 0 26px; gap: 22px; }
+        .eyebrow { margin-bottom: 12px; padding: 5px 9px; font-size: .7rem; }
+        h1 { font-size: clamp(2.75rem, 14vw, 4rem); line-height: .98; }
+        .lede { margin-top: 18px; font-size: .98rem; line-height: 1.65; }
+        .count-card {
+          display: flex;
+          align-items: center;
+          gap: 16px;
+          width: 100%;
+          padding: 15px 18px;
+          box-shadow: 3px 3px 0 var(--ink);
+        }
+        .count-card strong { font-size: 3.2rem; }
+        .count-card span { max-width: 130px; line-height: 1.25; }
+        .controls-wrap { padding: 10px 0 8px; }
         .controls { grid-template-columns: 1fr; }
-        .grid { grid-template-columns: 1fr; }
-        .skill-card:hover { transform: none; }
+        .search-box input, select { min-height: 48px; }
+        .filters { gap: 7px; padding: 11px 0 3px; scroll-snap-type: x proximity; }
+        .filter { min-height: 42px; padding: 8px 13px; scroll-snap-align: start; }
+        .results-bar { align-items: flex-start; padding: 21px 0 12px; }
+        .results-bar p { display: none; }
+        .grid { grid-template-columns: 1fr; gap: 14px; padding-bottom: 44px; }
+        .skill-card { border-radius: 18px; box-shadow: 0 5px 0 rgba(24, 33, 27, .9); }
+        .skill-card:hover { transform: none; box-shadow: 0 5px 0 rgba(24, 33, 27, .9); }
+        .card-head { padding: 16px 16px 14px; }
+        .badges { margin-bottom: 11px; }
+        .skill-name { font-size: 1.06rem; }
+        .skill-description { margin-top: 9px; font-size: .9rem; line-height: 1.62; }
+        .prompts { gap: 9px; padding: 12px; }
+        .prompt { min-height: 0; padding: 13px 55px 13px 13px; font-size: .85rem; }
+        .copy-button { top: 6px; right: 6px; width: 42px; height: 42px; border-radius: 9px; }
         footer { flex-direction: column; }
       }
 
@@ -348,14 +380,14 @@
   </head>
   <body>
     <header class="shell topbar">
-      <div class="brand"><span class="brand-mark" aria-hidden="true">$</span> MY SKILL INDEX</div>
+      <div class="brand"><span class="brand-mark" aria-hidden="true">$</span> 내 스킬 사전</div>
       <div class="status" id="updated">설치된 스킬을 불러오는 중</div>
     </header>
 
     <main>
       <section class="shell hero">
         <div>
-          <p class="eyebrow">COPY → PASTE → ASK</p>
+          <p class="eyebrow">복사 → 붙여넣기 → 질문</p>
           <h1>내 스킬을<br /><span>바로 쓰는 법</span></h1>
           <p class="lede">어떤 스킬이 있는지 찾고, 마음에 드는 질문을 복사하세요. 스킬 호출어까지 포함되어 있어 대화창에 그대로 붙여 넣으면 됩니다.</p>
         </div>

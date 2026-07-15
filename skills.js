@@ -1,11 +1,11 @@
 window.SKILL_CATALOG = {
-  "generatedAt": "2026-07-15T22:59:32.500Z",
+  "generatedAt": "2026-07-15T23:08:11.537Z",
   "count": 139,
   "skills": [
     {
       "name": "computer-use",
       "trigger": "$computer-use:computer-use",
-      "description": "Control Windows apps from ChatGPT",
+      "description": "Windows 앱을 직접 조작해 화면 확인, 입력, 클릭 같은 작업을 수행합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "computer-use 플러그인",
@@ -17,7 +17,7 @@ window.SKILL_CATALOG = {
     {
       "name": "control-in-app-browser",
       "trigger": "$browser:control-in-app-browser",
-      "description": "Control the in-app Browser for opening, navigating, inspecting visible or interactive page state, clicking, typing, screenshots, and local web testing. It can have existing signed-in sessions. For semantic operations on linked resources, prefer a purpose-built connector, API, or CLI when available.",
+      "description": "앱 내 브라우저에서 페이지를 열고 이동하며, 화면 상태 확인·클릭·입력·스크린샷·로컬 웹 테스트를 수행합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "browser 플러그인",
@@ -29,7 +29,7 @@ window.SKILL_CATALOG = {
     {
       "name": "gh-address-comments",
       "trigger": "$github:gh-address-comments",
-      "description": "Address actionable GitHub pull request review feedback. Use when the user wants to inspect unresolved review threads, requested changes, or inline review comments on a PR, then implement selected fixes. Use the GitHub app for PR metadata and flat comment reads, and use the bundled GraphQL script via `gh` whenever thread-level state, resolution status, or inline review context matters.",
+      "description": "GitHub PR의 미해결 리뷰와 변경 요청을 확인하고, 선택한 피드백을 코드에 반영합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "github 플러그인",
@@ -41,7 +41,7 @@ window.SKILL_CATALOG = {
     {
       "name": "gh-fix-ci",
       "trigger": "$github:gh-fix-ci",
-      "description": "Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions. Use the GitHub app from this plugin for PR metadata and patch context, and use `gh` for Actions check and log inspection before implementing any approved fix.",
+      "description": "GitHub Actions에서 실패한 PR 검사를 분석하고 로그를 바탕으로 문제를 수정합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "github 플러그인",
@@ -53,7 +53,7 @@ window.SKILL_CATALOG = {
     {
       "name": "github",
       "trigger": "$github:github",
-      "description": "Triage and orient GitHub repository, pull request, and issue work through the connected GitHub app. Use when the user asks for general GitHub help, wants PR or issue summaries, or needs repository context before choosing a more specific GitHub workflow.",
+      "description": "GitHub 저장소·PR·이슈의 맥락을 파악하고 현황 요약이나 작업 우선순위 정리를 돕습니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "github 플러그인",
@@ -63,45 +63,9 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "imagegen",
-      "trigger": "$imagegen",
-      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
-      "category": "개발·협업",
-      "source": "core",
-      "sourceLabel": "Codex 기본",
-      "examples": [
-        "$imagegen Generate a new image (concept art, product shot, cover, website hero)",
-        "$imagegen Generate a new image using one or more reference images for style, composition, or mood"
-      ]
-    },
-    {
-      "name": "joseon-sillok-search",
-      "trigger": "$joseon-sillok-search",
-      "description": "Search Joseon Dynasty Annals records from the official sillok.history.go.kr site with keyword search plus optional king/year narrowing.",
-      "category": "개발·협업",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$joseon-sillok-search 조선왕조실록에서 훈민정음 찾아줘",
-        "$joseon-sillok-search 세종 때 실록에서 측우기 관련 기사 검색해줘"
-      ]
-    },
-    {
-      "name": "k-schoollunch-menu",
-      "trigger": "$k-schoollunch-menu",
-      "description": "Use when the user asks for Korean school meal menus (급식 식단) by natural-language education office and school name, via k-skill-proxy NEIS school-search and school-meal routes.",
-      "category": "개발·협업",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$k-schoollunch-menu 서울특별시교육청 미래초등학교 오늘 급식 뭐야?",
-        "$k-schoollunch-menu ○○초 급식 식단 알려줘"
-      ]
-    },
-    {
       "name": "k-skill-cleaner",
       "trigger": "$k-skill-cleaner",
-      "description": "Interview the user and inspect coding-agent skill trigger counts to recommend unused K-skills for removal.",
+      "description": "설치된 K-스킬의 사용 현황과 트리거 수를 점검해 정리할 스킬을 추천합니다.",
       "category": "개발·협업",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -113,25 +77,13 @@ window.SKILL_CATALOG = {
     {
       "name": "k-skill-setup",
       "trigger": "$k-skill-setup",
-      "description": "After installing the full k-skill bundle, configure and verify the shared cross-platform setup, then optionally wire update checks and GitHub starring with explicit user consent.",
+      "description": "K-스킬 전체 묶음을 설치한 뒤 공통 환경을 설정·검증하고 선택적으로 업데이트 확인을 연결합니다.",
       "category": "개발·협업",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
         "$k-skill-setup 설치된 K-스킬을 처음 사용할 수 있도록 설정해줘",
         "$k-skill-setup K-스킬 환경과 필요한 자격 증명 상태를 점검해줘"
-      ]
-    },
-    {
-      "name": "kakao-map",
-      "trigger": "$kakao-map",
-      "description": "Kakao Local (장소 검색·주소-좌표 변환) + Kakao Mobility (자동차 길찾기) 를 k-skill-proxy 경유로 조회한다. 사용자 키 불필요.",
-      "category": "개발·협업",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$kakao-map 강남역 근처 스타벅스 찾아줘\" → keyword 검색 (x,y 중심)",
-        "$kakao-map 역삼동 카페 카테고리로 보여줘\" → category 검색 (FD6/CE7 등)"
       ]
     },
     {
@@ -183,15 +135,15 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "library-book-search",
-      "trigger": "$library-book-search",
-      "description": "Use when the user asks to search Korean library books, book details, library holdings, or whether a Korean public library owns a book via k-skill-proxy Data4Library routes.",
+      "name": "linear",
+      "trigger": "$linear:linear",
+      "description": "Linear의 이슈·프로젝트·팀 업무 흐름을 조회하고 생성하거나 수정합니다.",
       "category": "개발·협업",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
+      "source": "plugin",
+      "sourceLabel": "linear 플러그인",
       "examples": [
-        "$library-book-search 역사 관련 책 도서관 정보나루에서 찾아줘",
-        "$library-book-search 이 ISBN 소장한 서울 도서관 찾아줘"
+        "$linear:linear Linear에서 내게 배정된 진행 중 이슈를 정리해줘",
+        "$linear:linear 이 요구사항으로 Linear 이슈를 만들고 프로젝트에 연결해줘"
       ]
     },
     {
@@ -207,21 +159,9 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "notion-knowledge-capture",
-      "trigger": "$notion:notion-knowledge-capture",
-      "description": "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.",
-      "category": "개발·협업",
-      "source": "plugin",
-      "sourceLabel": "notion 플러그인",
-      "examples": [
-        "$notion:notion-knowledge-capture 이 대화의 결정사항을 Notion 문서로 정리해줘",
-        "$notion:notion-knowledge-capture 아이디어와 다음 할 일을 Notion 지식 문서로 저장해줘"
-      ]
-    },
-    {
       "name": "notion-meeting-intelligence",
       "trigger": "$notion:notion-meeting-intelligence",
-      "description": "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.",
+      "description": "Notion 자료와 추가 조사를 바탕으로 회의 안건, 사전 자료, 참석자별 브리핑을 준비합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "notion 플러그인",
@@ -233,7 +173,7 @@ window.SKILL_CATALOG = {
     {
       "name": "notion-spec-to-implementation",
       "trigger": "$notion:notion-spec-to-implementation",
-      "description": "Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them.",
+      "description": "Notion의 기획서나 기능 명세를 구현 계획, 작업 목록, 진행상황 관리 체계로 변환합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "notion 플러그인",
@@ -243,15 +183,15 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "real-estate-search",
-      "trigger": "$real-estate-search",
-      "description": "Korean apartment/officetel/villa/single-house real transaction price and rent lookups via k-skill-proxy. Based on tae0y's real-estate-mcp and MOLIT public data APIs.",
+      "name": "plugin-creator",
+      "trigger": "$plugin-creator",
+      "description": "Codex 플러그인 폴더와 필수 설정 파일을 만들고 개발·재설치 흐름까지 구성합니다.",
       "category": "개발·협업",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
+      "source": "core",
+      "sourceLabel": "Codex 기본",
       "examples": [
-        "$real-estate-search 잠실 리센츠 2024년 매매 실거래가 찾아줘",
-        "$real-estate-search 마포구 아파트 전세 실거래가 보여줘"
+        "$plugin-creator Codex용 새 플러그인 구조를 만들어줘",
+        "$plugin-creator 이 기능을 제공하는 Codex 플러그인을 스캐폴딩해줘"
       ]
     },
     {
@@ -269,7 +209,7 @@ window.SKILL_CATALOG = {
     {
       "name": "sites-building",
       "trigger": "$sites:sites-building",
-      "description": "Use Sites to build websites, including landing pages, portfolios, dashboards, portals, trackers, hubs, and internal tools. Always use Sites when the project contains `.openai/hosting.json`.",
+      "description": "랜딩페이지, 포트폴리오, 대시보드, 포털, 업무 도구 등 완성도 높은 웹사이트를 만듭니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "sites 플러그인",
@@ -281,7 +221,7 @@ window.SKILL_CATALOG = {
     {
       "name": "sites-hosting",
       "trigger": "$sites:sites-hosting",
-      "description": "Host websites with Sites. Always use after `sites-building`, and use for website publishing, deployment, hosting management, or projects containing `.openai/hosting.json`.",
+      "description": "완성된 웹사이트를 배포하고 공개 주소와 호스팅 상태를 관리합니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "sites 플러그인",
@@ -293,19 +233,19 @@ window.SKILL_CATALOG = {
     {
       "name": "skill-creator",
       "trigger": "$skill-creator",
-      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Codex's capabilities with specialized knowledge, workflows, or tool integrations.",
+      "description": "전문 지식이나 반복 작업을 Codex에서 활용할 수 있도록 새 스킬을 설계하거나 기존 스킬을 개선합니다.",
       "category": "개발·협업",
       "source": "core",
       "sourceLabel": "Codex 기본",
       "examples": [
-        "$skill-creator What functionality should the image-editor skill support? Editing, rotating, anything else?",
-        "$skill-creator Can you give some examples of how this skill would be used?"
+        "$skill-creator 이미지 편집 작업을 자동화하는 새 스킬을 만들어줘",
+        "$skill-creator 이 반복 업무를 처리할 수 있는 스킬 구조와 사용 예시를 작성해줘"
       ]
     },
     {
       "name": "skill-installer",
       "trigger": "$skill-installer",
-      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "description": "추천 목록이나 GitHub 저장소에서 Codex 스킬을 찾아 설치합니다.",
       "category": "개발·협업",
       "source": "core",
       "sourceLabel": "Codex 기본",
@@ -329,7 +269,7 @@ window.SKILL_CATALOG = {
     {
       "name": "yeet",
       "trigger": "$github:yeet",
-      "description": "Publish local changes to GitHub by confirming scope, committing intentionally, pushing the branch, and opening a draft PR through the GitHub app from this plugin, with `gh` used only as a fallback where connector coverage is insufficient.",
+      "description": "로컬 변경사항의 범위를 확인한 뒤 의도적으로 커밋하고 GitHub에 푸시해 초안 PR까지 만듭니다.",
       "category": "개발·협업",
       "source": "plugin",
       "sourceLabel": "github 플러그인",
@@ -339,21 +279,9 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "zipcode-search",
-      "trigger": "$zipcode-search",
-      "description": "Look up a Korean postcode and official English address from a known address with the official ePost integrated search page.",
-      "category": "개발·협업",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$zipcode-search 이 주소 우편번호랑 영문 주소 같이 알려줘",
-        "$zipcode-search 서울특별시 강남구 테헤란로 123 영문 주소로 바꿔줘"
-      ]
-    },
-    {
       "name": "emergency-room-beds",
       "trigger": "$emergency-room-beds",
-      "description": "Use when the user asks for nearby Korean emergency rooms, 응급실, ER, or emergency bed/병상 status near a location. Ask for the user's current location first unless a location was already provided.",
+      "description": "현재 위치 주변의 국내 응급실과 가용 병상 현황을 조회합니다.",
       "category": "건강·안전",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -423,21 +351,9 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "catchtable-sniper",
-      "trigger": "$catchtable-sniper",
-      "description": "Monitor Catchtable for open reservation slots and attempt booking using a logged-in Chrome session.",
-      "category": "교통·여행",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$catchtable-sniper 이번 주 토요일 저녁 캐치테이블 예약 가능한 시간을 찾아줘",
-        "$catchtable-sniper 원하는 식당의 취소 자리를 모니터링하도록 도와줘"
-      ]
-    },
-    {
       "name": "express-bus-booking",
       "trigger": "$express-bus-booking",
-      "description": "Search and assist Korean 고속버스/KOBUS bookings using official HTTP/API-first flows; use for 고속버스 예매, 시간표, 좌석 조회, 임시 선점, and official checkout-entry handoff.",
+      "description": "공식 경로를 통해 고속버스 시간표·좌석을 조회하고 예매 절차를 돕습니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -461,7 +377,7 @@ window.SKILL_CATALOG = {
     {
       "name": "foresttrip-vacancy",
       "trigger": "$foresttrip-vacancy",
-      "description": "Look up available Korean national forest recreation lodging or camping slots on foresttrip.go.kr. Use when the user asks for 숲나들e or 자연휴양림 빈 객실/빈자리 조회, not for booking.",
+      "description": "숲나들e에서 자연휴양림 숙소와 야영장의 빈 객실·빈자리를 조회합니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -471,9 +387,21 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "gongsijiga-search",
+      "trigger": "$gongsijiga-search",
+      "description": "국토교통부가 공시하는 필지별 개별공시지가를 지번 기준으로 조회합니다.",
+      "category": "교통·여행",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$gongsijiga-search 서울 강남구 역삼동 736 공시지가 알려줘",
+        "$gongsijiga-search 전라남도 무안군 청계면 청천리 100번지 개별공시지가"
+      ]
+    },
+    {
       "name": "intercity-bus-booking",
       "trigger": "$intercity-bus-booking",
-      "description": "Search and assist Korean 시외버스/Tmoney bookings using official HTTP/API-first flows; use for 시외버스 예매, 시간표, 좌석/요금 조회, and official checkout-entry handoff.",
+      "description": "공식 경로를 통해 시외버스 시간표·요금·좌석을 조회하고 예매 절차를 돕습니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -485,7 +413,7 @@ window.SKILL_CATALOG = {
     {
       "name": "korean-transit-route",
       "trigger": "$korean-transit-route",
-      "description": "Korean door-to-door public transit routing (subway + bus + walking) via ODsay LIVE API with Kakao geocoding for address-to-address queries. Use when the user asks for 지하철/버스/대중교통 길찾기, 환승 경로, 소요시간, or transit directions between two places in Korea.",
+      "description": "주소 사이의 지하철·버스·도보 환승 경로와 예상 소요시간을 안내합니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -497,25 +425,13 @@ window.SKILL_CATALOG = {
     {
       "name": "ktx-booking",
       "trigger": "$ktx-booking",
-      "description": "Search, reserve, inspect, and cancel KTX or Korail tickets in Korea with the korail2 + pycryptodome Python packages. Use when the user asks for KTX seats, Korail bookings, train changes, reservation status, remaining seat numbers, car-by-car seats, or power-outlet/good-seat tips.",
+      "description": "KTX·코레일 열차를 검색하고 좌석 확인, 예약, 변경, 취소를 돕습니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
         "$ktx-booking 서울에서 부산 가는 KTX 찾아줘",
         "$ktx-booking 코레일 예약 확인해줘"
-      ]
-    },
-    {
-      "name": "linear",
-      "trigger": "$linear:linear",
-      "description": "Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear.",
-      "category": "교통·여행",
-      "source": "plugin",
-      "sourceLabel": "linear 플러그인",
-      "examples": [
-        "$linear:linear Linear에서 내게 배정된 진행 중 이슈를 정리해줘",
-        "$linear:linear 이 요구사항으로 Linear 이슈를 만들고 프로젝트에 연결해줘"
       ]
     },
     {
@@ -528,18 +444,6 @@ window.SKILL_CATALOG = {
       "examples": [
         "$localdata-business-status 제주시 ○○호텔 지금 영업 중이야? 오래된 곳이야?\" — 사업자번호를 몰라도 상호+시군구로 조회",
         "$localdata-business-status 이 동네 가게 폐업했어?\", \"이 식당 인허가가 언제야(업력)?"
-      ]
-    },
-    {
-      "name": "lotto-results",
-      "trigger": "$lotto-results",
-      "description": "Check Korean Lotto draw results, latest rounds, and ticket matches with the k-lotto npm package. Use when the user asks for winning numbers, payout details, or whether their numbers matched.",
-      "category": "교통·여행",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$lotto-results 이번 주 로또 번호 뭐야",
-        "$lotto-results 1210회 당첨번호 알려줘"
       ]
     },
     {
@@ -567,21 +471,21 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "plugin-creator",
-      "trigger": "$plugin-creator",
-      "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, valid manifest defaults, and personal-marketplace entries by default. Use when Codex needs to create a new personal plugin, add optional plugin structure, generate or update marketplace entries for plugin ordering and availability metadata, or update an existing local plugin during development with the CLI-driven cachebuster and reinstall flow.",
+      "name": "real-estate-search",
+      "trigger": "$real-estate-search",
+      "description": "국토교통부 공공데이터를 바탕으로 국내 아파트·오피스텔·빌라·단독주택의 실거래가와 전월세를 조회합니다.",
       "category": "교통·여행",
-      "source": "core",
-      "sourceLabel": "Codex 기본",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
       "examples": [
-        "$plugin-creator Codex용 새 플러그인 구조를 만들어줘",
-        "$plugin-creator 이 기능을 제공하는 Codex 플러그인을 스캐폴딩해줘"
+        "$real-estate-search 잠실 리센츠 2024년 매매 실거래가 찾아줘",
+        "$real-estate-search 마포구 아파트 전세 실거래가 보여줘"
       ]
     },
     {
       "name": "seoul-subway-arrival",
       "trigger": "$seoul-subway-arrival",
-      "description": "Look up Seoul real-time subway arrival information with the official Seoul Open Data API. Use when the user asks when a train arrives, which trains are approaching a station, or how crowded Seoul subway timing looks right now.",
+      "description": "서울시 공식 실시간 데이터를 이용해 지하철 도착 예정 열차를 조회합니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -593,7 +497,7 @@ window.SKILL_CATALOG = {
     {
       "name": "srt-booking",
       "trigger": "$srt-booking",
-      "description": "Search, reserve, inspect, and cancel SRT tickets in Korea with the SRTrain library. Use when the user asks for SRT seat availability, booking, canceling, or sold-out retry plans.",
+      "description": "SRT 열차의 좌석을 검색하고 예약·취소·매진 시 재시도 계획을 돕습니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -605,7 +509,7 @@ window.SKILL_CATALOG = {
     {
       "name": "subway-lost-property",
       "trigger": "$subway-lost-property",
-      "description": "Use when the user asks how to look up 지하철 분실물 or 유실물 by 역명/물품명. v1 is an 안내형/하이브리드 skill that structures the official LOST112 + 서울교통공사 flow conservatively.",
+      "description": "역명이나 물품명을 바탕으로 LOST112와 서울교통공사의 지하철 분실물 확인 절차를 안내합니다.",
       "category": "교통·여행",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -735,9 +639,21 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "korean-scholarship-search",
+      "trigger": "$korean-scholarship-search",
+      "description": "한국장학재단·대학·재단·기업·공공기관의 장학금 공고를 찾고 금액과 지원 조건별로 분류합니다.",
+      "category": "금융·기업",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$korean-scholarship-search 한국 장학금 전부 찾아줘",
+        "$korean-scholarship-search 서울대 학부생이 지원 가능한 재단 장학금 찾아줘"
+      ]
+    },
+    {
       "name": "korean-stock-search",
       "trigger": "$korean-stock-search",
-      "description": "Use k-skill-proxy to search Korean listed stocks, inspect KRX base information, and fetch daily trade snapshots without asking the user to issue a KRX API key.",
+      "description": "개인 API 키 없이 국내 상장 종목 검색, KRX 기본정보, 일별 거래 현황을 조회합니다.",
       "category": "금융·기업",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -819,27 +735,27 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "catchtable-sniper",
+      "trigger": "$catchtable-sniper",
+      "description": "로그인된 Chrome 세션을 이용해 캐치테이블 예약 가능 시간을 확인하고 예약 시도를 돕습니다.",
+      "category": "기타",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$catchtable-sniper 이번 주 토요일 저녁 캐치테이블 예약 가능한 시간을 찾아줘",
+        "$catchtable-sniper 원하는 식당의 취소 자리를 모니터링하도록 도와줘"
+      ]
+    },
+    {
       "name": "cheap-gas-nearby",
       "trigger": "$cheap-gas-nearby",
-      "description": "Use when the user asks for nearby cheapest gas stations or 근처 가장 싼 주유소. Always ask the user's current location first, then use Kakao Map anchor resolution plus official Opinet fuel-price APIs.",
+      "description": "현재 위치를 기준으로 한국석유공사 유가정보를 활용해 가까운 저렴한 주유소를 찾습니다.",
       "category": "기타",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
         "$cheap-gas-nearby 근처 가장 싼 주유소 찾아줘",
         "$cheap-gas-nearby 서울역 근처 휘발유 제일 싼 데 어디야?"
-      ]
-    },
-    {
-      "name": "delivery-tracking",
-      "trigger": "$delivery-tracking",
-      "description": "Track CJ대한통운 and 우체국 parcels by invoice number with official carrier endpoints, and structure the workflow around a carrier adapter that can grow to more couriers later.",
-      "category": "기타",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$delivery-tracking CJ대한통운 송장 조회해줘",
-        "$delivery-tracking 우체국 택배 지금 어디야"
       ]
     },
     {
@@ -855,21 +771,21 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "korean-character-count",
-      "trigger": "$korean-character-count",
-      "description": "Count Korean text deterministically with exact grapheme, line, and byte contracts for self-intros and form limits.",
+      "name": "kakao-bar-nearby",
+      "trigger": "$kakao-bar-nearby",
+      "description": "현재 위치 주변에서 영업 중인 술집을 찾아 메뉴·좌석·전화번호 정보를 확인합니다.",
       "category": "기타",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
-        "$korean-character-count 이 자기소개서 1000자 넘는지 정확히 세줘",
-        "$korean-character-count 이 텍스트를 UTF-8 byte 기준으로 계산해줘"
+        "$kakao-bar-nearby 서울역 근처 술집 찾아줘",
+        "$kakao-bar-nearby 강남에서 지금 영업중인 와인바 뭐 있어?"
       ]
     },
     {
       "name": "korean-middle-korean",
       "trigger": "$korean-middle-korean",
-      "description": "Convert incoming Korean text into a deterministic Korean Middle Korean-style rewrite with archaic particles, endings, Hanja hints, and tone-mark flavor.",
+      "description": "현대 한국어 문장을 옛 조사·어미·한자 힌트를 사용한 중세국어풍 문장으로 바꿉니다.",
       "category": "기타",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -881,7 +797,7 @@ window.SKILL_CATALOG = {
     {
       "name": "visualize",
       "trigger": "$visualize:visualize",
-      "description": "Create visualizations and interactive tools in conversation. Use when asked to show how something works, make simulators or labs, maps, plots, charts or graphs, comparisons, scenarios, adjustable inputs, and exploration.",
+      "description": "지도·차트·그래프·비교 도구·시뮬레이터처럼 직접 조작할 수 있는 시각화를 만듭니다.",
       "category": "기타",
       "source": "plugin",
       "sourceLabel": "visualize 플러그인",
@@ -917,7 +833,7 @@ window.SKILL_CATALOG = {
     {
       "name": "household-waste-info",
       "trigger": "$household-waste-info",
-      "description": "Use when the user asks for 생활쓰레기 배출 요일/시간/장소 정보 by 지역명(시군구) and wants official data.go.kr household waste guidance.",
+      "description": "시·군·구별 생활쓰레기 배출 요일, 시간, 장소를 공식 공공데이터로 안내합니다.",
       "category": "날씨·생활",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -953,7 +869,7 @@ window.SKILL_CATALOG = {
     {
       "name": "parking-lot-search",
       "trigger": "$parking-lot-search",
-      "description": "Use when the user asks for nearby parking lots or 근처 주차장/공영주차장. Always ask the user's current location first, then use official Data.go.kr public parking data through k-skill-proxy or the parking-lot-search package.",
+      "description": "현재 위치 주변의 공영·공공 주차장을 공식 공공데이터로 검색합니다.",
       "category": "날씨·생활",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -965,7 +881,7 @@ window.SKILL_CATALOG = {
     {
       "name": "public-restroom-nearby",
       "trigger": "$public-restroom-nearby",
-      "description": "Use when the user asks for nearby public/open restrooms or 근처 화장실. Always ask the user's current location first, then use the official nationwide public-restroom standard dataset plus Kakao anchor resolution.",
+      "description": "현재 위치 주변의 공중화장실과 개방화장실을 전국 표준데이터로 검색합니다.",
       "category": "날씨·생활",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -999,9 +915,33 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "zipcode-search",
+      "trigger": "$zipcode-search",
+      "description": "알고 있는 국내 주소로 공식 우편번호와 영문 주소를 조회합니다.",
+      "category": "날씨·생활",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$zipcode-search 이 주소 우편번호랑 영문 주소 같이 알려줘",
+        "$zipcode-search 서울특별시 강남구 테헤란로 123 영문 주소로 바꿔줘"
+      ]
+    },
+    {
+      "name": "delivery-tracking",
+      "trigger": "$delivery-tracking",
+      "description": "운송장 번호로 CJ대한통운과 우체국 택배의 배송 현황을 조회합니다.",
+      "category": "리서치·데이터",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$delivery-tracking CJ대한통운 송장 조회해줘",
+        "$delivery-tracking 우체국 택배 지금 어디야"
+      ]
+    },
+    {
       "name": "donation-place-search",
       "trigger": "$donation-place-search",
-      "description": "Use when the user asks where to donate, 기부처 조회, or donation place recommendations by Korean location and category. Recommend recipients with best-effort 1365 verification-assist links and never execute donations.",
+      "description": "국내 지역과 분야를 기준으로 기부처 후보를 찾고 공식 확인 링크와 함께 추천합니다.",
       "category": "리서치·데이터",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1013,25 +953,13 @@ window.SKILL_CATALOG = {
     {
       "name": "geeknews-search",
       "trigger": "$geeknews-search",
-      "description": "GeekNews public RSS/Atom feed로 긱뉴스 게시물을 조회, 검색, 상세 확인하는 읽기 전용 스킬.",
+      "description": "GeekNews 공개 피드에서 게시물을 조회하고 키워드로 검색합니다.",
       "category": "리서치·데이터",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
         "$geeknews-search 긱뉴스 오늘 뭐 올라왔어?",
         "$geeknews-search 긱뉴스에서 Claude 관련 글 찾아줘"
-      ]
-    },
-    {
-      "name": "gongsijiga-search",
-      "trigger": "$gongsijiga-search",
-      "description": "|",
-      "category": "리서치·데이터",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$gongsijiga-search 서울 강남구 역삼동 736 공시지가 알려줘",
-        "$gongsijiga-search 전라남도 무안군 청계면 청천리 100번지 개별공시지가"
       ]
     },
     {
@@ -1059,21 +987,33 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "kakao-bar-nearby",
-      "trigger": "$kakao-bar-nearby",
-      "description": "Use when the user asks for nearby bars or 근처 술집. Always ask the user's current location first, then use Kakao Map search + place detail panels to find open-now bars with menu, seating, and phone hints.",
+      "name": "joseon-sillok-search",
+      "trigger": "$joseon-sillok-search",
+      "description": "조선왕조실록 공식 사이트에서 키워드로 기록을 찾고 왕과 연도를 기준으로 범위를 좁혀 검색합니다.",
       "category": "리서치·데이터",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
-        "$kakao-bar-nearby 서울역 근처 술집 찾아줘",
-        "$kakao-bar-nearby 강남에서 지금 영업중인 와인바 뭐 있어?"
+        "$joseon-sillok-search 조선왕조실록에서 훈민정음 찾아줘",
+        "$joseon-sillok-search 세종 때 실록에서 측우기 관련 기사 검색해줘"
+      ]
+    },
+    {
+      "name": "kakao-map",
+      "trigger": "$kakao-map",
+      "description": "카카오 장소 검색·주소 좌표 변환·자동차 길찾기를 개인 API 키 없이 이용합니다.",
+      "category": "리서치·데이터",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$kakao-map 강남역 근처 스타벅스 찾아줘\" → keyword 검색 (x,y 중심)",
+        "$kakao-map 역삼동 카페 카테고리로 보여줘\" → category 검색 (FD6/CE7 등)"
       ]
     },
     {
       "name": "kakaotalk-mac",
       "trigger": "$kakaotalk-mac",
-      "description": "Search local KakaoTalk archives on Apple Silicon macOS through the katok CLI.",
+      "description": "Apple Silicon Mac에서 로컬 카카오톡 보관 자료를 검색합니다.",
       "category": "리서치·데이터",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1083,21 +1023,9 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "korean-scholarship-search",
-      "trigger": "$korean-scholarship-search",
-      "description": "Search Korean scholarship announcements across official KOSAF, university, foundation, company, and public-sector sources, extract amount and eligibility, and filter results by school, income band, student level, and organization type. Users may invoke it with the phrase 장학금 검색 및 조회.",
-      "category": "리서치·데이터",
-      "source": "k-skill",
-      "sourceLabel": "K-스킬",
-      "examples": [
-        "$korean-scholarship-search 한국 장학금 전부 찾아줘",
-        "$korean-scholarship-search 서울대 학부생이 지원 가능한 재단 장학금 찾아줘"
-      ]
-    },
-    {
       "name": "kosis-stats",
       "trigger": "$kosis-stats",
-      "description": "국가데이터처가 운영하는 KOSIS(국가통계포털, kosis.kr) Open API로 한국 공식 통계표를 검색하고 메타데이터·데이터·대용량 자료를 조회한다. Use when the user asks for 한국 공식 통계 (인구, 가구, 물가, 고용 등) 수치 조회, not for analysis or visualization.",
+      "description": "국가통계포털 KOSIS에서 인구·가구·물가·고용 등 국내 공식 통계표와 수치를 조회합니다.",
       "category": "리서치·데이터",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1107,21 +1035,33 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "naver-blog-research",
-      "trigger": "$naver-blog-research",
-      "description": "Search Naver blogs, read full post content, and download images using only python3 stdlib — no API key required.",
+      "name": "library-book-search",
+      "trigger": "$library-book-search",
+      "description": "국내 공공도서관의 도서 정보와 소장 여부를 검색합니다.",
       "category": "리서치·데이터",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
-        "$naver-blog-research 네이버 블로그에서 결혼식 체크리스트 검색해줘",
-        "$naver-blog-research 네이버 블로그 리서치 해줘"
+        "$library-book-search 역사 관련 책 도서관 정보나루에서 찾아줘",
+        "$library-book-search 이 ISBN 소장한 서울 도서관 찾아줘"
+      ]
+    },
+    {
+      "name": "documents",
+      "trigger": "$documents:documents",
+      "description": "Word 문서를 만들고 편집하며, 변경사항 표시와 페이지 렌더링을 통해 최종 배치까지 검증합니다.",
+      "category": "문서·콘텐츠",
+      "source": "plugin",
+      "sourceLabel": "documents 플러그인",
+      "examples": [
+        "$documents:documents 첨부한 Word 문서를 읽고 핵심 내용을 정리해 새 문서로 만들어줘",
+        "$documents:documents 이 계약서 초안을 수정하고 변경사항을 표시해줘"
       ]
     },
     {
       "name": "excel-live-control",
       "trigger": "$spreadsheets:excel-live-control",
-      "description": "Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established live Excel task. Do not use for standalone spreadsheet files or Google Sheets.",
+      "description": "현재 열려 있는 Microsoft Excel 통합문서를 연결된 세션에서 직접 조작합니다.",
       "category": "문서·콘텐츠",
       "source": "plugin",
       "sourceLabel": "spreadsheets 플러그인",
@@ -1131,15 +1071,51 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "hatch-pet",
+      "trigger": "$hatch-pet",
+      "description": "캐릭터 이미지를 바탕으로 Codex 호환 애니메이션 펫을 만들고 검사·수정·패키징합니다.",
+      "category": "문서·콘텐츠",
+      "source": "personal",
+      "sourceLabel": "개인 스킬",
+      "examples": [
+        "$hatch-pet 이 Codex 펫 프로젝트를 검사하고 문제가 있으면 고쳐줘",
+        "$hatch-pet 새 펫을 만들고 패키징 전에 시각적으로 검증해줘"
+      ]
+    },
+    {
       "name": "hwp",
       "trigger": "$hwp",
-      "description": "Use kordoc for agent-native HWP/HWPX document parsing, JSON extraction, diffing, form-field extraction, and Markdown→HWPX reverse conversion (read/convert only — for binary editing use rhwp-edit).",
+      "description": "HWP·HWPX 문서를 읽고 구조화된 데이터 추출, 버전 비교, 양식 필드 추출, Markdown 변환을 수행합니다.",
       "category": "문서·콘텐츠",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
         "$hwp 이 HWP 파일을 Markdown으로 바꿔줘",
         "$hwp 공문서를 JSON 구조로 뽑아서 AI가 읽게 해줘"
+      ]
+    },
+    {
+      "name": "imagegen",
+      "trigger": "$imagegen",
+      "description": "사진·일러스트·텍스처·목업처럼 비트맵 형태의 새 이미지를 만들거나 기존 이미지를 편집합니다.",
+      "category": "문서·콘텐츠",
+      "source": "core",
+      "sourceLabel": "Codex 기본",
+      "examples": [
+        "$imagegen 따뜻한 색감의 여행 서비스 메인 이미지를 만들어줘",
+        "$imagegen 첨부한 이미지를 참고해 같은 분위기의 새 이미지를 만들어줘"
+      ]
+    },
+    {
+      "name": "korean-character-count",
+      "trigger": "$korean-character-count",
+      "description": "자기소개서와 입력 제한에 맞춰 한글 글자·줄·바이트 수를 정확하게 계산합니다.",
+      "category": "문서·콘텐츠",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$korean-character-count 이 자기소개서 1000자 넘는지 정확히 세줘",
+        "$korean-character-count 이 텍스트를 UTF-8 byte 기준으로 계산해줘"
       ]
     },
     {
@@ -1157,7 +1133,7 @@ window.SKILL_CATALOG = {
     {
       "name": "korean-slang-writing",
       "trigger": "$korean-slang-writing",
-      "description": "Use curated Korean trending-slang candidates plus best-effort Namu Wiki lookups to write witty Korean text with up-to-date slang, with conservative safety and freshness guardrails.",
+      "description": "최근 한국어 유행어 후보를 참고해 재치 있으면서도 과하지 않은 문장을 작성합니다.",
       "category": "문서·콘텐츠",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1169,7 +1145,7 @@ window.SKILL_CATALOG = {
     {
       "name": "korean-spell-check",
       "trigger": "$korean-spell-check",
-      "description": "Use Nara/PNU Korean spell-check surfaces conservatively to proofread Korean text, chunk long input, and return change-focused correction suggestions.",
+      "description": "한국어 맞춤법 검사 결과를 보수적으로 검토해 변경 중심의 교정안을 제공합니다.",
       "category": "문서·콘텐츠",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1179,9 +1155,33 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "naver-blog-research",
+      "trigger": "$naver-blog-research",
+      "description": "별도 API 키 없이 네이버 블로그를 검색하고 본문을 읽거나 이미지를 내려받습니다.",
+      "category": "문서·콘텐츠",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$naver-blog-research 네이버 블로그에서 결혼식 체크리스트 검색해줘",
+        "$naver-blog-research 네이버 블로그 리서치 해줘"
+      ]
+    },
+    {
+      "name": "notion-knowledge-capture",
+      "trigger": "$notion:notion-knowledge-capture",
+      "description": "대화와 결정사항을 위키·사용법·FAQ 같은 구조화된 Notion 문서로 정리합니다.",
+      "category": "문서·콘텐츠",
+      "source": "plugin",
+      "sourceLabel": "notion 플러그인",
+      "examples": [
+        "$notion:notion-knowledge-capture 이 대화의 결정사항을 Notion 문서로 정리해줘",
+        "$notion:notion-knowledge-capture 아이디어와 다음 할 일을 Notion 지식 문서로 저장해줘"
+      ]
+    },
+    {
       "name": "notion-research-documentation",
       "trigger": "$notion:notion-research-documentation",
-      "description": "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.",
+      "description": "여러 Notion 자료를 조사해 근거가 포함된 브리핑, 비교표, 보고서로 통합합니다.",
       "category": "문서·콘텐츠",
       "source": "plugin",
       "sourceLabel": "notion 플러그인",
@@ -1191,9 +1191,21 @@ window.SKILL_CATALOG = {
       ]
     },
     {
+      "name": "openai-docs",
+      "trigger": "$openai-docs",
+      "description": "OpenAI 제품과 API, Codex 사용법, 최신 모델 선택을 공식 문서와 근거를 바탕으로 안내합니다.",
+      "category": "문서·콘텐츠",
+      "source": "core",
+      "sourceLabel": "Codex 기본",
+      "examples": [
+        "$openai-docs OpenAI Responses API로 도구 호출을 구현하는 최신 방법을 알려줘",
+        "$openai-docs OpenAI API의 구조화 출력 예제 코드를 공식 문서 기준으로 작성해줘"
+      ]
+    },
+    {
       "name": "pdf",
       "trigger": "$pdf:pdf",
-      "description": "Read, create, inspect, render, and verify PDF files where visual layout matters. Use Poppler rendering plus Python tools such as reportlab, pdfplumber, and pypdf for generation and extraction.",
+      "description": "PDF를 읽고 만들며, 페이지 렌더링을 통해 표와 시각적 배치까지 검증합니다.",
       "category": "문서·콘텐츠",
       "source": "plugin",
       "sourceLabel": "pdf 플러그인",
@@ -1205,7 +1217,7 @@ window.SKILL_CATALOG = {
     {
       "name": "Presentations",
       "trigger": "$presentations:Presentations",
-      "description": "Create or edit PowerPoint or Google Slides decks",
+      "description": "파워포인트 또는 구글 슬라이드 발표자료를 새로 만들거나 편집합니다.",
       "category": "문서·콘텐츠",
       "source": "plugin",
       "sourceLabel": "presentations 플러그인",
@@ -1217,7 +1229,7 @@ window.SKILL_CATALOG = {
     {
       "name": "rhwp-advanced",
       "trigger": "$rhwp-advanced",
-      "description": "Debug HWP layout, dump document IR, compare versions, extract thumbnails, and unlock read-only HWPs with the upstream rhwp Rust CLI (export-svg/dump/dump-pages/ir-diff/thumbnail/convert).",
+      "description": "HWP 문서 구조와 레이아웃을 분석하고 버전 비교, 썸네일 추출, 읽기 전용 해제를 수행합니다.",
       "category": "문서·콘텐츠",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1229,7 +1241,7 @@ window.SKILL_CATALOG = {
     {
       "name": "rhwp-edit",
       "trigger": "$rhwp-edit",
-      "description": "Edit HWP documents — insert/delete text, replace-all, create tables, set cell text — with the k-skill-rhwp CLI that wraps the @rhwp/core WASM engine (rhwp by Edward Kim).",
+      "description": "HWP 문서의 글자 삽입·삭제·일괄 교체, 표 생성, 셀 내용 수정을 수행합니다.",
       "category": "문서·콘텐츠",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1241,7 +1253,7 @@ window.SKILL_CATALOG = {
     {
       "name": "Spreadsheets",
       "trigger": "$spreadsheets:Spreadsheets",
-      "description": "Create, edit, analyze, and verify standalone spreadsheet files or Google Sheets-ready workbooks, including .xlsx, .xls, .csv, and .tsv. Do not use for live controlling Microsoft Excel app or a live Excel session.",
+      "description": "Excel·CSV·TSV 등 독립형 스프레드시트 파일을 만들고 편집·분석·검증합니다.",
       "category": "문서·콘텐츠",
       "source": "plugin",
       "sourceLabel": "spreadsheets 플러그인",
@@ -1253,7 +1265,7 @@ window.SKILL_CATALOG = {
     {
       "name": "template-creator",
       "trigger": "$template-creator:template-creator",
-      "description": "Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a template using, from, or based on an attached Word document, PowerPoint presentation, or Excel workbook, or explicitly asks to edit or update a passed artifact-template skill. Do not use for one-off artifact creation from an existing template.",
+      "description": "Word·PowerPoint·Excel 파일을 바탕으로 반복 사용 가능한 개인용 문서 템플릿 스킬을 만듭니다.",
       "category": "문서·콘텐츠",
       "source": "plugin",
       "sourceLabel": "template-creator 플러그인",
@@ -1277,7 +1289,7 @@ window.SKILL_CATALOG = {
     {
       "name": "court-auction-notice-search",
       "trigger": "$court-auction-notice-search",
-      "description": "Browse 대법원경매정보(courtauction.go.kr) 부동산 매각공고 by 매각기일·법원·기일/기간 입찰, expand each notice into 사건번호·용도·주소·감정평가액·최저매각가, search property items by free conditions(지역·용도·가격·면적·유찰횟수), and look up a case directly by 법원+사건번호. Read-only, slow-by-design (~2s/call) to avoid IP blocks.",
+      "description": "대법원경매정보에서 법원·매각기일·사건번호·지역·용도·가격 조건으로 부동산 경매 물건을 조회합니다.",
       "category": "법률·행정",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1311,18 +1323,6 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "documents",
-      "trigger": "$documents:documents",
-      "description": "Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow. Use `render_docx.py` to generate page PNGs (and optional PDF) for visual QA, then iterate until layout is flawless before delivering the final document.",
-      "category": "법률·행정",
-      "source": "plugin",
-      "sourceLabel": "documents 플러그인",
-      "examples": [
-        "$documents:documents 첨부한 Word 문서를 읽고 핵심 내용을 정리해 새 문서로 만들어줘",
-        "$documents:documents 이 계약서 초안을 수정하고 변경사항을 표시해줘"
-      ]
-    },
-    {
       "name": "g2b-order-plan-search",
       "trigger": "$g2b-order-plan-search",
       "description": "조달청 나라장터 발주계획현황서비스로 물품·공사·용역·외자 발주계획 목록을 검색한다.",
@@ -1335,21 +1335,9 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "hatch-pet",
-      "trigger": "$hatch-pet",
-      "description": "Create, repair, validate, visually QA, and package Codex-compatible v2 animated pets from character art, generated images, company or prospect brand cues, or visual references. Use for any new Codex pet, custom mascot, non-pixel pet style, brand-inspired pet, existing-pet repair, or 8x11 spritesheet workflow requiring all 9 standard animation rows, 16 look directions, deterministic assembly, QA artifacts, and spriteVersionNumber 2 packaging.",
-      "category": "법률·행정",
-      "source": "personal",
-      "sourceLabel": "개인 스킬",
-      "examples": [
-        "$hatch-pet 이 Codex 펫 프로젝트를 검사하고 문제가 있으면 고쳐줘",
-        "$hatch-pet 새 펫을 만들고 패키징 전에 시각적으로 검증해줘"
-      ]
-    },
-    {
       "name": "korean-law-search",
       "trigger": "$korean-law-search",
-      "description": "Search Korean statutes, articles, precedents, interpretations, and local ordinances via k-skill-proxy. Use when the user asks for Korean law/article/precedent lookups.",
+      "description": "국내 법령·조문·판례·해석례·자치법규를 검색합니다.",
       "category": "법률·행정",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1361,7 +1349,7 @@ window.SKILL_CATALOG = {
     {
       "name": "korean-patent-search",
       "trigger": "$korean-patent-search",
-      "description": "Search Korean patent and utility-model publications through the official KIPRIS Plus Open API with keyword search plus application-number detail lookup.",
+      "description": "KIPRIS Plus 공식 API로 국내 특허와 실용신안 공보를 키워드 또는 출원번호로 조회합니다.",
       "category": "법률·행정",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1385,7 +1373,7 @@ window.SKILL_CATALOG = {
     {
       "name": "lh-notice-search",
       "trigger": "$lh-notice-search",
-      "description": "Search official LH 청약 (Korea Land & Housing Corporation lease/subscription) 공고 lists through k-skill-proxy. Use when a user asks about 청년/행복/영구/국민/매입/전세임대, 분양주택, 신혼희망타운 공고 marketed on apply.lh.or.kr.",
+      "description": "LH 청약센터의 임대·분양주택 공고를 유형과 대상 조건에 맞춰 검색합니다.",
       "category": "법률·행정",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1493,7 +1481,7 @@ window.SKILL_CATALOG = {
     {
       "name": "daiso-product-search",
       "trigger": "$daiso-product-search",
-      "description": "Look up Daiso products by store name and product keyword using official Daiso Mall store/search/stock surfaces. Use when the user wants to know whether a product is available at a specific Daiso store.",
+      "description": "다이소 공식 검색·재고 화면을 이용해 매장과 상품을 찾고 특정 매장의 재고를 확인합니다.",
       "category": "쇼핑·제품",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1563,18 +1551,6 @@ window.SKILL_CATALOG = {
       ]
     },
     {
-      "name": "openai-docs",
-      "trigger": "$openai-docs",
-      "description": "Use when the user asks how to build with OpenAI products or APIs, asks about Codex itself or choosing Codex surfaces, needs up-to-date official documentation with citations, help choosing the latest model for a use case, or model upgrade and prompt-upgrade guidance; use OpenAI docs MCP tools for non-Codex docs questions, use the Codex manual helper first for broad Codex self-knowledge, and restrict fallback browsing to official OpenAI domains.",
-      "category": "쇼핑·제품",
-      "source": "core",
-      "sourceLabel": "Codex 기본",
-      "examples": [
-        "$openai-docs OpenAI Responses API로 도구 호출을 구현하는 최신 방법을 알려줘",
-        "$openai-docs OpenAI API의 구조화 출력 예제 코드를 공식 문서 기준으로 작성해줘"
-      ]
-    },
-    {
       "name": "used-car-price-search",
       "trigger": "$used-car-price-search",
       "description": "주요 한국 렌터카 업체를 비교한 뒤 SK렌터카 다이렉트 타고BUY inventory snapshot 으로 중고차 가격/인수가를 조회한다.",
@@ -1584,6 +1560,18 @@ window.SKILL_CATALOG = {
       "examples": [
         "$used-car-price-search 아반떼 중고차 가격 봐줘",
         "$used-car-price-search SK렌터카 타고BUY에 K3 얼마야?"
+      ]
+    },
+    {
+      "name": "k-schoollunch-menu",
+      "trigger": "$k-schoollunch-menu",
+      "description": "교육청과 학교 이름으로 국내 학교의 급식 식단을 조회합니다.",
+      "category": "스포츠·문화",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$k-schoollunch-menu 서울특별시교육청 미래초등학교 오늘 급식 뭐야?",
+        "$k-schoollunch-menu ○○초 급식 식단 알려줘"
       ]
     },
     {
@@ -1601,7 +1589,7 @@ window.SKILL_CATALOG = {
     {
       "name": "kbo-results",
       "trigger": "$kbo-results",
-      "description": "Fetch KBO game schedules and results for a specific date with the kbo-game npm package. Use when the user asks for today's KBO games, yesterday's scores, or a date-specific scoreboard.",
+      "description": "특정 날짜의 KBO 경기 일정과 결과, 점수를 조회합니다.",
       "category": "스포츠·문화",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
@@ -1649,13 +1637,25 @@ window.SKILL_CATALOG = {
     {
       "name": "lck-analytics",
       "trigger": "$lck-analytics",
-      "description": "Riot 공식 LoL Esports 데이터와 Oracle's Elixir 스타일 historical 데이터로 LCK 경기 결과, 현재 순위, live turning point, 밴픽 matchup/synergy, patch meta, 팀 파워 레이팅을 조회한다.",
+      "description": "LCK 경기 결과·순위·밴픽 조합·패치 메타·팀 전력을 공식 경기 데이터로 분석합니다.",
       "category": "스포츠·문화",
       "source": "k-skill",
       "sourceLabel": "K-스킬",
       "examples": [
         "$lck-analytics 오늘 LCK 경기 결과 알려줘",
         "$lck-analytics 2026-04-01 한화 경기 결과랑 순위 보여줘"
+      ]
+    },
+    {
+      "name": "lotto-results",
+      "trigger": "$lotto-results",
+      "description": "로또 당첨번호, 등수별 당첨금, 보유 번호의 당첨 여부를 확인합니다.",
+      "category": "스포츠·문화",
+      "source": "k-skill",
+      "sourceLabel": "K-스킬",
+      "examples": [
+        "$lotto-results 이번 주 로또 번호 뭐야",
+        "$lotto-results 1210회 당첨번호 알려줘"
       ]
     },
     {
